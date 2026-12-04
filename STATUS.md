@@ -13,6 +13,6 @@
   - G3 top rank reward: leaderboard kosong saat spawn (pola G04 game); fix tidak mengubah game/dossier — output identik.
   - G4 originality: fix adalah penghapusan satu baris buggy; tidak ada konten yang dicopy.
   - G5 safety: tidak ada elemen terlarang; fix justru MENGHAPUS operasi destruktif (menghapus direktori output).
-- Commits (master → origin/main): 1994958c (build asli, DITOLAK grader) → 16c1923 (fix rmSync) → <STATUS.md commit> (STATUS.md ini).
+- Commits (master → origin/main): 1994958c (build asli, DITOLAK grader) → 16c1923 (fix rmSync) → commit STATUS.md ini di atas 16c1923 (hash HEAD ada di git log).
 - Sesi yang menulis file di HEAD: builder 56e20e32-116e-42ba-9160-d539471776ff (semua file di 1994958c); f59a5303-71bf-4d77-ad15-845cd289dd4e (main.ts fix); sesi resume ini (STATUS.md). Parent bundle ketiganya BERSAMA untuk submit round 2.
 - Next: parent finalisasi ulang — bundle builder + f59a5303 + sesi resume ini, check (0 failed), submit round 2 (cek quota endpoint dulu), verifikasi live via status endpoint, append registry, nota 09:32.
